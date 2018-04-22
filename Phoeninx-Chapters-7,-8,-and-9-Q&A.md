@@ -23,11 +23,4 @@
      1: Business project work 
      2: Internal IT projects
      3: Changes
-   & 4: The book is vague and never mentions the fourth type of work, it even mentions at the end of the chapter that he
-        doesn't yet understand what the fourth type is. I read a couple of chapters ahead and he still doesn't have it 
-        figured out. If I could take a shot at it, the last type of work involved is persistence, or repetition. It takes
-        work to keep doing what needs to be done over and over again, and that takes all parts to keep going at it. There
-        is a level of self-awareness of work on the the person and behaviors before any of the other's occur. You have to 
-        keep doing something over and over again as habit so that the work is implemented. You have to repeat the three 
-        types of work, they don't stop until you quit or retire. The IT world is always moving, never stopping even for 
-        us IT types.
+   & 4: Firefights, or unplanned work. I had to read all the way to chapter 15 to figure this one out.
