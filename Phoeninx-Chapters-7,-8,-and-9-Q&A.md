@@ -1,15 +1,16 @@
 
    * Who is Erik Reid?
-     Erik is a technology guru and potential new board member. 
+
+        Erik is a technology guru and potential new board member. 
 
    * Why does he take our main character to the production floor?  What is he trying to illustrate?
      
-     He is trying to get him to rethink how the workflow is happening so that he can identify critical points in the 
-     organization and separate the planned work from the unplanned work to maximize workflow. He also wanted to show Bill
-     that there is no difference between IT infrastructure and any other business operation. They all require the same 
-     type of understanding, and he wanted Bill to understand it so that he could control the release of work into IT 
-     operations so that the constrained resources are doing the work that serves the bigger functionality of the 
-     organization vs. one on one operations. 
+        He is trying to get him to rethink how the workflow is happening so that he can identify critical points in the 
+        organization and separate the planned work from the unplanned work to maximize workflow. He also wanted to show 
+        Bill that there is no difference between IT infrastructure and any other business operation. They all require the 
+        same type of understanding, and he wanted Bill to understand it so that he could control the release of work into 
+        IT operations so that the constrained resources are doing the work that serves the bigger functionality of the 
+        organization vs. one on one operations. 
 
    * List the different kinds of work Erik outlines
       
